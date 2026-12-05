@@ -14,7 +14,7 @@ import os
 import re
 import sqlite3
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 
@@ -24,7 +24,9 @@ from janela import JANELA_HORAS, janelas, na_janela
 from verificar_apelidos import BANCO, PASTA
 
 RESULTADOS = os.path.join(PASTA, "dados", "resultados.csv")
-# Se o flop de cada episódio teve eliminação (sim/nao). Episódio sem linha = resultado ainda não revelado.
+# Se o flop de cada episódio teve eliminação (sim/nao), quem perdeu o flop sem sair (segunda chance) e se
+# dá para testar a previsão (teste = nao quando o resultado saiu no próprio episódio).
+# Episódio sem linha = resultado ainda não revelado.
 ELIMINACOES = os.path.join(PASTA, "dados", "eliminacoes.csv")
 AVALIACAO = os.path.join(PASTA, "dados", "avaliacao.json")
 RESUMOS = os.path.join(PASTA, "dados", "resumos.json")
@@ -56,6 +58,7 @@ def limpar_citacao(texto, limite=320):
     return texto if len(texto) <= limite else texto[:limite].rsplit(" ", 1)[0] + "…"
 
 
+BRASILIA = timezone(timedelta(hours=-3))  # o Brasil não tem mais horário de verão
 PROXIMO = os.path.join(PASTA, "dados", "proximo_episodio.json")  # data do próximo relatório, escrita à mão
 # Temas escolhidos à mão para comprovar, com comentários reais, os fatos citados no resumo de cada episódio.
 COMENTARIOS_RESUMO = os.path.join(PASTA, "dados", "comentarios_resumo.json")
@@ -191,8 +194,15 @@ def main():
     resultados = pd.read_csv(RESULTADOS)
     eliminacoes = {}
     if os.path.exists(ELIMINACOES):
-        for linha in pd.read_csv(ELIMINACOES, dtype=str).fillna("").itertuples():
-            eliminacoes[int(linha.episodio)] = {"houve": linha.houve_eliminacao.strip().lower() == "sim", "motivo": linha.motivo}
+        for linha in pd.read_csv(ELIMINACOES, dtype=str).fillna("").to_dict("records"):
+            eliminacoes[int(linha["episodio"])] = {
+                "houve": linha["houve_eliminacao"].strip().lower() == "sim",
+                "motivo": linha["motivo"],
+                # Quem perdeu o flop mas ficou no programa (segunda chance): a previsão é testada com essa pessoa.
+                "perdeu_flop": linha.get("perdeu_flop", "").strip() or None,
+                # "nao" quando não dá para testar a previsão, como no ep. 6, em que o resultado saiu no próprio episódio.
+                "teste": linha.get("teste", "").strip().lower() != "nao",
+            }
 
     # Quem venceu a prova do flop de cada episódio: já está salvo e não entra na previsão.
     vencedores_flop = {}
@@ -308,7 +318,8 @@ def main():
 
     dados = {
         "exemplo": False,
-        "atualizado_em": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        # Data de Brasília: rodando à noite, a data em UTC já seria a do dia seguinte.
+        "atualizado_em": datetime.now(BRASILIA).strftime("%Y-%m-%d"),
         "proximo": proximo_episodio(episodios),
         "modelo": processados["modelo"].mode().iat[0] if len(processados) else None,
         "total_comentarios": int(len(comentarios)),

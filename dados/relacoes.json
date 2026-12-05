@@ -730,5 +730,157 @@
         "curtidas": 15042
       }
     ]
+  },
+  "6": {
+    "critica_e_elogio": [
+      {
+        "criticada": "Aysha Pink",
+        "elogiada": "Talitah Sampaio",
+        "comentarios": 1156
+      },
+      {
+        "criticada": "Bárbara Freitas",
+        "elogiada": "Talitah Sampaio",
+        "comentarios": 63
+      },
+      {
+        "criticada": "Matthel",
+        "elogiada": "Talitah Sampaio",
+        "comentarios": 60
+      },
+      {
+        "criticada": "Latyffa Romayale",
+        "elogiada": "Talitah Sampaio",
+        "comentarios": 59
+      },
+      {
+        "criticada": "Latyffa Romayale",
+        "elogiada": "Jheny Albano",
+        "comentarios": 40
+      },
+      {
+        "criticada": "Aysha Pink",
+        "elogiada": "Matthel",
+        "comentarios": 37
+      },
+      {
+        "criticada": "Jheny Albano",
+        "elogiada": "Talitah Sampaio",
+        "comentarios": 35
+      },
+      {
+        "criticada": "Latyffa Romayale",
+        "elogiada": "Matthel",
+        "comentarios": 32
+      }
+    ],
+    "elogiadas_juntas": [
+      {
+        "participantes": [
+          "Matthel",
+          "Talitah Sampaio"
+        ],
+        "comentarios": 23
+      },
+      {
+        "participantes": [
+          "Latyffa Romayale",
+          "Talitah Sampaio"
+        ],
+        "comentarios": 23
+      },
+      {
+        "participantes": [
+          "Gabriel Queiroz",
+          "Talitah Sampaio"
+        ],
+        "comentarios": 23
+      },
+      {
+        "participantes": [
+          "Jheny Albano",
+          "Talitah Sampaio"
+        ],
+        "comentarios": 14
+      },
+      {
+        "participantes": [
+          "Gabriel Queiroz",
+          "Latyffa Romayale"
+        ],
+        "comentarios": 13
+      },
+      {
+        "participantes": [
+          "Jheny Albano",
+          "Matthel"
+        ],
+        "comentarios": 12
+      },
+      {
+        "participantes": [
+          "Bárbara Freitas",
+          "Talitah Sampaio"
+        ],
+        "comentarios": 11
+      },
+      {
+        "participantes": [
+          "Bárbara Freitas",
+          "Gabriel Queiroz"
+        ],
+        "comentarios": 10
+      }
+    ],
+    "temas_mais_curtidos": [
+      {
+        "participante": "Aysha Pink",
+        "tema": "Segunda chance injusta",
+        "comentarios": 1098,
+        "curtidas": 81667
+      },
+      {
+        "participante": "Aysha Pink",
+        "tema": "Agressividade com Talitah",
+        "comentarios": 977,
+        "curtidas": 62453
+      },
+      {
+        "participante": "Talitah Sampaio",
+        "tema": "Agressividade e gritos de Aysha",
+        "comentarios": 462,
+        "curtidas": 50085
+      },
+      {
+        "participante": "Talitah Sampaio",
+        "tema": "Resiliência e força de Talitah",
+        "comentarios": 381,
+        "curtidas": 45976
+      },
+      {
+        "participante": "Talitah Sampaio",
+        "tema": "Perseguição e bullying contra Talitah",
+        "comentarios": 1080,
+        "curtidas": 45739
+      },
+      {
+        "participante": "Aysha Pink",
+        "tema": "Omissão de Edu e Fih",
+        "comentarios": 445,
+        "curtidas": 32787
+      },
+      {
+        "participante": "Talitah Sampaio",
+        "tema": "Omissão dos apresentadores e elenco",
+        "comentarios": 376,
+        "curtidas": 30805
+      },
+      {
+        "participante": "Talitah Sampaio",
+        "tema": "Misoginia no tratamento com Talitah",
+        "comentarios": 290,
+        "curtidas": 20507
+      }
+    ]
   }
 }

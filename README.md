@@ -10,22 +10,23 @@ Projeto de dados e IA que acompanha, episódio a episódio, como a torcida reage
 
 A pergunta central: **a torcida consegue prever quem sai?**
 
-Quem sai no flop só é revelado no começo do episódio seguinte, e a janela de 48 horas fecha antes disso. Então a torcida comenta cada episódio sem saber o resultado, e o saldo funciona como uma previsão da torcida. A comparação é feita só entre quem estava no flop e não venceu a prova de eliminação, porque só eles podiam sair (quem vence o flop já termina o episódio salvo). O eliminado é registrado em `dados/resultados.csv` no episódio do flop, mesmo que o resultado seja revelado no episódio seguinte.
+Quem sai no flop só é revelado no começo do episódio seguinte, e a janela de 48 horas fecha antes disso. Então a torcida comenta cada episódio sem saber o resultado, e o saldo funciona como uma previsão da torcida. A comparação é feita só entre quem estava no flop e não venceu a prova de eliminação, porque só eles podiam sair (quem vence o flop já termina o episódio salvo). O eliminado é registrado em `dados/resultados.csv` no episódio do flop, mesmo que o resultado seja revelado no episódio seguinte. Quando o resultado sai no próprio episódio, como no 6, os comentários já sabem quem saiu, e o episódio fica fora da conta.
 
 > Projeto em andamento, atualizado a cada episódio da temporada (outubro de 2026 a janeiro de 2027).
 
 ## O que os dados mostram até agora
 
-Depois de 5 episódios e 35.753 comentários lidos (as primeiras 48 horas de cada episódio):
+Depois de 6 episódios e 51.091 comentários lidos (as primeiras 48 horas de cada episódio):
 
-- **A torcida acertou 2 das 3 eliminações que dava para prever.** Em cada flop, a comparação é feita entre quem não venceu a prova de eliminação.
+- **A torcida acertou 3 das 4 previsões que dava para testar.** Em cada flop, a comparação é feita entre quem não venceu a prova de eliminação.
   - **Episódio 1, acertou:** Peter tinha o pior saldo do flop (−75) e saiu.
   - **Episódio 3, errou:** a aposta era Breia (−53), mas quem saiu foi Rhanyane, que tinha saldo positivo (+15).
   - **Episódio 4, acertou, por pouco:** Breia (−76) e Matthel (−75) ficaram separados por pouco mais de um ponto, e Breia saiu.
-  - **Episódio 5, aguardando:** Matthel e Bárbara se salvaram no flop, e a aposta entre as duas que sobraram é Aysha (−67), contra Talitah (+33). O resultado sai no começo do episódio 6.
-- **No episódio 2 não há previsão para testar:** Paizinho desistiu durante a prova do flop, então a torcida já sabia quem ia sair.
-- **Talitah Sampaio foi o nome mais citado da temporada no episódio 4:** 2.544 menções e saldo de +80, depois de vencer a prova de cola quente mesmo amarrada a Jheny. Muitos elogios a ela vêm junto de críticas a quem a enfrentou: 129 comentários com Aysha e 128 com Matthel.
-- **No episódio 5, a briga entre Aysha e Talitah virou o assunto principal:** 298 comentários criticaram Aysha e elogiaram Talitah na mesma frase, o par mais frequente da temporada.
+  - **Episódio 5, acertou:** Matthel e Bárbara se salvaram no flop, e entre as duas que sobraram, Aysha tinha o pior saldo (−67, contra +33 de Talitah) e perdeu o flop. Ela não saiu: no começo do episódio 6, as juradas deram a ela uma segunda chance. Como a previsão é sobre quem perde o flop, o episódio conta como acerto (`dados/eliminacoes.csv`, coluna `perdeu_flop`).
+- **Nos episódios 2 e 6 não há previsão para testar:** no 2, Paizinho desistiu durante a prova do flop; no 6, Jheny e Matthel foram eliminados no próprio episódio. Nos dois casos, os comentários já sabiam quem saiu.
+- **No episódio 4, Talitah Sampaio teve 2.544 menções e saldo de +80,** depois de vencer a prova de cola quente mesmo amarrada a Jheny. Muitos elogios a ela vêm junto de críticas a quem a enfrentou: 129 comentários com Aysha e 128 com Matthel.
+- **No episódio 5, a briga entre Aysha e Talitah virou o assunto principal:** 298 comentários criticaram Aysha e elogiaram Talitah na mesma frase, o par mais frequente da temporada até então.
+- **No episódio 6, a segunda chance de Aysha levou a conversa ao recorde:** 15.338 comentários, o dobro do episódio anterior. Aysha teve 4.253 menções e saldo de −90, o pior da temporada, e 1.156 comentários criticaram Aysha e elogiaram Talitah na mesma frase. Talitah subiu de +33 para +75.
 - **Gabriel Queiroz teve o maior saldo da temporada no episódio 3 (+97)**, com 541 elogios e nenhuma crítica, e caiu para +34 no episódio 4, depois de escolher amarrar Jheny e Talitah.
 - **A maior virada continua sendo a de Matthel,** que caiu de +56 para −51 entre os episódios 1 e 2, depois da discussão sobre etarismo com Talitah.
 
@@ -61,7 +62,7 @@ Na rodada 2, das 47 menções que a revisão marcou como elogio ou crítica, só
 
 - `dados/participantes.json`: as 12 participantes e as formas como são citadas.
 - `dados/dicionario.csv`: gírias, bordões e referências da torcida, com o sentido de cada um, que vão no prompt do classificador.
-- `dados/eliminacoes.csv`: se o flop de cada episódio teve eliminação. Um episódio sem linha aqui é tratado como resultado ainda não revelado, e o painel mostra a aposta da torcida.
+- `dados/eliminacoes.csv`: se o flop de cada episódio teve eliminação, quem perdeu o flop sem sair (`perdeu_flop`, para segunda chance) e se dá para testar a previsão (`teste` = `nao` quando o resultado sai no próprio episódio). Um episódio sem linha aqui é tratado como resultado ainda não revelado, e o painel mostra a aposta da torcida.
 - `dados/vencedores_flop.csv`: quem venceu a prova do flop em cada episódio. Essa pessoa já está salva e fica fora da previsão.
 - `dados/resultados.csv`: resultados oficiais por episódio (Venceu, Salvo, Flop, Eliminado, Desistiu).
 - `dados/relacoes.json`: comparações entre participantes e curtidas somadas por tema, calculadas pelo `relacoes.py`.

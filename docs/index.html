@@ -742,7 +742,9 @@
   const ROTULO = { Venceu: "venceu", Salvo: "seguiu na disputa", Flop: "flop", Eliminado: "saiu", Desistiu: "desistiu" };
   const ETIQUETA = { Venceu: "venceu", Flop: "flop", Eliminado: "saiu", Desistiu: "desistiu" };
   const SAIU = r => r === "Eliminado" || r === "Desistiu";
-  const NO_EPISODIO = r => r === "Eliminado" ? "Flop" : r;
+  // Quem sai do flop costuma ser revelado só no começo do episódio seguinte, então a página do episódio mostra "flop".
+  // Exceção: quando o resultado saiu no próprio episódio (ep. 6), a página já mostra quem saiu.
+  const NO_EPISODIO = (r, ep) => r === "Eliminado" && !(ep && ep.eliminacao && ep.eliminacao.teste === false) ? "Flop" : r;
   const primeiroNome = n => n.split(" ")[0];
   // Iniciais só das palavras com maiúscula: "Paizinho dos Looks" vira PL.
   const iniciais = n => n.split(" ").filter(p => /^[A-ZÀ-Ú]/.test(p)).slice(0, 2).map(p => p[0]).join("");
@@ -901,7 +903,7 @@
       const fora = antes || SAIU(p.resultado);
       const temSaldo = p.mencoes > 0;
       // Quem sai do flop só é revelado no episódio seguinte: na página do próprio episódio, aparece como "flop".
-      const situacao = antes ? `${p.comoSaiu === "Desistiu" ? "desistiu" : "saiu"} no ep. ${p.saiuEm}` : p.resultado !== "Salvo" ? ROTULO[NO_EPISODIO(p.resultado)] : "";
+      const situacao = antes ? `${p.comoSaiu === "Desistiu" ? "desistiu" : "saiu"} no ep. ${p.saiuEm}` : p.resultado !== "Salvo" ? ROTULO[NO_EPISODIO(p.resultado, ep)] : "";
       const li = document.createElement("li");
       li.className = tam;
       const fotoP = (D.fotos || {})[p.nome];
@@ -925,7 +927,7 @@
     ol.innerHTML = "";
     lista.forEach((p, i) => {
       const neg = pct(p.negativo, p.mencoes), pos = pct(p.positivo, p.mencoes);
-      const r = NO_EPISODIO(p.resultado);
+      const r = NO_EPISODIO(p.resultado, ep);
       const classe = r === "Venceu" ? "venceu" : SAIU(r) ? "saiu" : "";
       const li = document.createElement("li");
       li.innerHTML = `
@@ -1083,10 +1085,15 @@
     if (flop.length < 2) return null;
     const ordem = flop.slice().sort((a, b) => a.saldo - b.saldo);
     const [pior, segundo] = ordem;
-    const saiu = flop.find(p => p.resultado === "Eliminado");
+    const el = ep.eliminacao || {};
+    // Resultado revelado no próprio episódio (ep. 6): os comentários já sabiam quem saiu, então não há o que testar.
+    if (el.teste === false) return { tipo: "sem-eliminacao", ep: ep.numero, flop, noFlop, salvos, pior, motivo: el.motivo };
+    // Segunda chance (ep. 5): quem perdeu o flop ficou no programa, mas a previsão é testada com essa pessoa.
+    const perdeu = el.perdeu_flop ? flop.find(p => p.nome === el.perdeu_flop) : null;
+    const saiu = flop.find(p => p.resultado === "Eliminado") || perdeu;
     const ultimo = ep.numero === eps[eps.length - 1].numero;
     const empate = segundo && arred(segundo.saldo) - arred(pior.saldo) < 5;
-    if (saiu) return { tipo: "resultado", ep: ep.numero, flop, noFlop, salvos, pior, saiu, acertou: pior.nome === saiu.nome };
+    if (saiu) return { tipo: "resultado", ep: ep.numero, flop, noFlop, salvos, pior, saiu, segundaChance: saiu === perdeu, acertou: pior.nome === saiu.nome };
     const semEliminacao = ep.eliminacao && !ep.eliminacao.houve;
     return { tipo: semEliminacao || !ultimo ? "sem-eliminacao" : "aguardando", ep: ep.numero, flop, noFlop, salvos, pior, segundo, empate, motivo: semEliminacao ? ep.eliminacao.motivo : "" };
   }
@@ -1098,7 +1105,10 @@
     else if (prev.tipo === "resultado") {
       partes.push(`No flop estavam ${listaNomes(prev.noFlop)}.`);
       if (prev.salvos.length) partes.push(`${listaNomes(prev.salvos)} ${prev.salvos.length > 1 ? "se salvaram" : "venceu a prova do flop e ficou"}, então a comparação é entre os outros ${porExtenso(prev.flop.length)}.`);
-      partes.push(prev.acertou
+      if (prev.segundaChance) partes.push(prev.acertou
+        ? `${primeiroNome(prev.saiu.nome)} tinha o pior saldo entre elas (${sinal(prev.saiu.saldo)}) e perdeu o flop: a torcida acertou. Ela ganhou uma segunda chance e voltou no episódio ${ep.numero + 1}.`
+        : `O pior saldo era de ${primeiroNome(prev.pior.nome)} (${sinal(prev.pior.saldo)}), mas quem perdeu o flop foi ${primeiroNome(prev.saiu.nome)} (${sinal(prev.saiu.saldo)}): a torcida errou. ${primeiroNome(prev.saiu.nome)} ganhou uma segunda chance e voltou no episódio ${ep.numero + 1}.`);
+      else partes.push(prev.acertou
         ? `${primeiroNome(prev.saiu.nome)} tinha o pior saldo entre eles (${sinal(prev.saiu.saldo)}) e foi quem saiu: a torcida acertou.`
         : `O pior saldo era de ${primeiroNome(prev.pior.nome)} (${sinal(prev.pior.saldo)}), mas quem saiu foi ${primeiroNome(prev.saiu.nome)} (${sinal(prev.saiu.saldo)}): a torcida errou.`);
     } else if (prev.tipo === "aguardando") {
@@ -1107,7 +1117,12 @@
       partes.push(prev.empate
         ? `A torcida aponta ${primeiroNome(prev.pior.nome)} (${sinal(prev.pior.saldo)}), praticamente empatada com ${primeiroNome(prev.segundo.nome)} (${sinal(prev.segundo.saldo)}).`
         : `A torcida aponta ${primeiroNome(prev.pior.nome)}, com o pior saldo entre eles (${sinal(prev.pior.saldo)}).`);
-    } else partes.push(`No flop estavam ${listaNomes(prev.noFlop)}. ${prev.motivo ? prev.motivo + "." : "Ninguém foi eliminado."} Não há previsão para testar neste episódio.`);
+    } else {
+      // Resultado revelado no próprio episódio: já dá para dizer quem se salvou e quem saiu.
+      const sairam = ep.eliminacao && ep.eliminacao.teste === false ? prev.noFlop.filter(p => p.resultado === "Eliminado") : [];
+      const desfecho = sairam.length ? ` ${prev.salvos.length ? listaNomes(prev.salvos) + (prev.salvos.length > 1 ? " se salvaram, e " : " se salvou, e ") : ""}${listaNomes(sairam)} ${sairam.length > 1 ? "saíram" : "saiu"}.` : "";
+      partes.push(`No flop estavam ${listaNomes(prev.noFlop)}.${desfecho} ${prev.motivo ? prev.motivo + "." : "Ninguém foi eliminado."} Não há previsão para testar neste episódio.`);
+    }
     if (desistiu && !(prev && prev.motivo)) partes.push(`${primeiroNome(desistiu.nome)} desistiu, então fica fora da comparação.`);
     return partes.join(" ");
   }
@@ -1120,7 +1135,7 @@
       const certos = ate.filter(x => x.acertou).length;
       const placar = document.createElement("p");
       placar.className = "placar";
-      placar.innerHTML = `Até o episódio ${atual}, a torcida acertou <strong>${certos} de ${ate.length}</strong> ${ate.length === 1 ? "saída" : "saídas"}.`;
+      placar.innerHTML = `Até o episódio ${atual}, a torcida acertou <strong>${certos} de ${ate.length}</strong> ${ate.length === 1 ? "previsão" : "previsões"}.`;
       box.appendChild(placar);
     }
     eps.filter(e => e.numero === atual).forEach(ep => {
@@ -1264,7 +1279,7 @@
       <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Trajetória do saldo: ${traj.map(t => "episódio " + t.ep.numero + " " + sinal(t.p.saldo)).join(", ")}" style="width:100%;height:auto;overflow:visible;font-family:var(--texto)">${mini}</svg>
       <table>
         <thead><tr><th>Episódio</th><th>Resultado</th><th>Menções</th><th>Saldo</th></tr></thead>
-        <tbody>${traj.map(t => `<tr><td>${t.ep.numero}</td><td>${t.p.resultado ? (t.p.resultado === "Salvo" ? "seguiu" : ROTULO[t.ep.numero < atual ? t.p.resultado : NO_EPISODIO(t.p.resultado)]) : "fora"}</td><td>${fmt(t.p.mencoes)}</td><td>${sinal(t.p.saldo)}</td></tr>`).join("")}</tbody>
+        <tbody>${traj.map(t => `<tr><td>${t.ep.numero}</td><td>${t.p.resultado ? (t.p.resultado === "Salvo" ? "seguiu" : ROTULO[t.ep.numero < atual ? t.p.resultado : NO_EPISODIO(t.p.resultado, t.ep)]) : "fora"}</td><td>${fmt(t.p.mencoes)}</td><td>${sinal(t.p.saldo)}</td></tr>`).join("")}</tbody>
       </table>
       ${parte || citacoes ? `<p class="sub" style="margin-top:1.2rem;font-size:.78rem">Resumo escrito com apoio de IA a partir de todas as menções, separadas por tema, e do que aconteceu em cada episódio. Os números foram conferidos e o texto foi revisado. Elogio ou crítica seguem a classificação do modelo, que pode errar em ironias; as citações em destaque passam por revisão humana.</p>` : ""}`;
     fichaConteudo.querySelectorAll(".ficha-eps button").forEach(b => b.addEventListener("click", () => {
@@ -1434,7 +1449,7 @@
     box.innerHTML = `<li class="aposta"><span class="rot">A torcida adivinha quem sai?</span><h3>${esc(titulo)}</h3>
       ${duelo ? `<div class="duelo" style="--n:${lista.length}">${duelo}</div>` : ""}
       ${base}
-      ${antes.length ? `<p class="placar2"><strong>${certos} de ${antes.length}</strong> ${antes.length === 1 ? "eliminação prevista" : "eliminações previstas"} nos episódios anteriores</p>` : ""}</li>`;
+      ${antes.length ? `<p class="placar2"><strong>${certos} de ${antes.length}</strong> ${antes.length === 1 ? "previsão certa" : "previsões certas"} nos episódios anteriores</p>` : ""}</li>`;
     box.querySelectorAll(".duelo button").forEach(bt => bt.addEventListener("click", () => abrirFicha(bt.dataset.nome)));
   }
 

@@ -1,13 +1,13 @@
 window.DADOS = {
   "exemplo": false,
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-12-05",
   "proximo": {
-    "numero": 6,
-    "estreia": "2026-12-01T20:00:00-03:00",
-    "relatorio": "2026-12-03T22:00:00-03:00"
+    "numero": 7,
+    "estreia": "2026-12-08T20:00:00-03:00",
+    "relatorio": "2026-12-10T22:00:00-03:00"
   },
   "modelo": "gemini-3.1-flash-lite",
-  "total_comentarios": 35753,
+  "total_comentarios": 51091,
   "episodios": [
     {
       "numero": 1,
@@ -15,7 +15,9 @@ window.DADOS = {
       "comentarios": 5888,
       "eliminacao": {
         "houve": true,
-        "motivo": ""
+        "motivo": "",
+        "perdeu_flop": null,
+        "teste": true
       },
       "venceu_flop": [
         "Breia"
@@ -1372,7 +1374,9 @@ window.DADOS = {
       "comentarios": 7481,
       "eliminacao": {
         "houve": false,
-        "motivo": "Paizinho desistiu durante a prova do flop, então já se sabia quem ia sair"
+        "motivo": "Paizinho desistiu durante a prova do flop, então já se sabia quem ia sair",
+        "perdeu_flop": null,
+        "teste": true
       },
       "venceu_flop": [],
       "janela": {
@@ -2838,7 +2842,9 @@ window.DADOS = {
       "comentarios": 5599,
       "eliminacao": {
         "houve": true,
-        "motivo": ""
+        "motivo": "",
+        "perdeu_flop": null,
+        "teste": true
       },
       "venceu_flop": [
         "Matthel"
@@ -4153,7 +4159,9 @@ window.DADOS = {
       "comentarios": 9423,
       "eliminacao": {
         "houve": true,
-        "motivo": ""
+        "motivo": "",
+        "perdeu_flop": null,
+        "teste": true
       },
       "venceu_flop": [
         "Aysha Pink"
@@ -5508,7 +5516,12 @@ window.DADOS = {
       "numero": 5,
       "video_id": "qA2iuy0xTTU",
       "comentarios": 7362,
-      "eliminacao": null,
+      "eliminacao": {
+        "houve": false,
+        "motivo": "Aysha perdeu o flop, mas ganhou uma segunda chance e voltou no episódio 6",
+        "perdeu_flop": "Aysha Pink",
+        "teste": true
+      },
       "venceu_flop": [
         "Matthel",
         "Bárbara Freitas"
@@ -6637,6 +6650,1372 @@ window.DADOS = {
           "temas": []
         }
       ]
+    },
+    {
+      "numero": 6,
+      "video_id": "QO-2y2OlyEM",
+      "comentarios": 15338,
+      "eliminacao": {
+        "houve": true,
+        "motivo": "O resultado do flop foi revelado no próprio episódio, então os comentários já sabiam quem saiu",
+        "perdeu_flop": null,
+        "teste": false
+      },
+      "venceu_flop": [
+        "Talitah Sampaio",
+        "Latyffa Romayale"
+      ],
+      "janela": {
+        "horas": 48,
+        "inicio": "2026-12-01T18:55:39Z",
+        "fim": "2026-12-03T18:55:39Z",
+        "aberta": false,
+        "fora_da_janela": 273
+      },
+      "comentarios_com_citacao": 7899,
+      "cenas": {
+        "por_minuto": [
+          4,
+          0,
+          1,
+          11,
+          6,
+          43,
+          8,
+          25,
+          7,
+          4,
+          7,
+          12,
+          15,
+          0,
+          8,
+          45,
+          43,
+          0,
+          10,
+          5,
+          16,
+          1,
+          0,
+          11,
+          7,
+          5,
+          7,
+          10,
+          4,
+          3,
+          10,
+          2,
+          5,
+          6,
+          4,
+          3,
+          3,
+          2,
+          3,
+          2,
+          1,
+          3,
+          1,
+          2,
+          9,
+          6,
+          2,
+          8,
+          6,
+          6,
+          1,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          2,
+          3,
+          7,
+          4,
+          4,
+          6,
+          8,
+          5,
+          10,
+          6,
+          5,
+          6,
+          3,
+          6,
+          5,
+          3,
+          0,
+          0,
+          4,
+          3,
+          1,
+          1,
+          16,
+          7,
+          12,
+          4,
+          4,
+          2
+        ],
+        "picos": [
+          {
+            "minuto": 15,
+            "segundos": 957,
+            "citacoes": 96,
+            "descricao": "Eduardo pergunta o que está acontecendo entre as duas, e Aysha manda Talitah ficar calada enquanto ela responde.",
+            "comentario": "16:00 tudo nessa cena é bizarro: a cara de satisfação do Edu, o elenco omisso (e alguns até rindo) e a Thalita TOTALMENTE desconfortável. É muita hipocrisia da Dia TV e dos meninos, que sempre falam tanto em lutar pelas minorias, deixarem isso passar em branco, LGBTs não são a única minoria que existe viu? No Brasil,…",
+            "curtidas": 232
+          },
+          {
+            "minuto": 5,
+            "segundos": 320,
+            "citacoes": 57,
+            "descricao": "As juradas dizem que Aysha carregou a live da semana anterior e dão a ela uma segunda chance no flop.",
+            "comentario": "5:04 Achei isso muito injusto e decepcionante.",
+            "curtidas": 7
+          },
+          {
+            "minuto": 20,
+            "segundos": 1210,
+            "citacoes": 22,
+            "descricao": "Latyffa e Jheny escolhem, sem o elenco saber, as vantagens que vão usar aos 29 minutos de prova.",
+            "comentario": "20:45 achei boazinhas demais, se fosse eu pegaria o de tirar apenas uma foto",
+            "curtidas": 5
+          }
+        ]
+      },
+      "participantes": [
+        {
+          "nome": "Aysha Pink",
+          "resultado": "Salvo",
+          "mencoes": 4253,
+          "positivo": 160,
+          "negativo": 3984,
+          "neutro": 109,
+          "saldo": -89.913,
+          "elogio": {
+            "texto": "E o bom vê outras mulheres presente dando razão a Aysha",
+            "curtidas": 7
+          },
+          "critica": {
+            "texto": "Não acredito que esperei tudo isso pra no final a aysha continuar no programa!!",
+            "curtidas": 25014
+          },
+          "temas": [
+            {
+              "id": 2,
+              "nome": "Segunda chance injusta",
+              "descricao": "Os comentários questionam a decisão da produção de manter Aysha no programa após um desempenho ruim, considerando injusto com outros eliminados.",
+              "mencoes": 1098,
+              "pct": 26,
+              "positivo": 38,
+              "negativo": 1042,
+              "neutro": 18,
+              "exemplo": {
+                "texto": "Não acredito que esperei tudo isso pra no final a aysha continuar no programa!!",
+                "curtidas": 25014,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 1,
+              "nome": "Agressividade com Talitah",
+              "descricao": "Os comentários criticam a forma como Aysha grita, manda Talitah calar a boca e a trata com agressividade verbal constante.",
+              "mencoes": 977,
+              "pct": 23,
+              "positivo": 11,
+              "negativo": 961,
+              "neutro": 5,
+              "exemplo": {
+                "texto": "Não é possível que a Aysha não se enxerga ao ponto de se sentir na liberdade de gritar assim com as pessoas",
+                "curtidas": 8997,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 4,
+              "nome": "Omissão de Edu e Fih",
+              "descricao": "Os comentários expressam decepção com os apresentadores por não intervirem ou repreenderem Aysha diante dos ataques contra Talitah.",
+              "mencoes": 445,
+              "pct": 10,
+              "positivo": 1,
+              "negativo": 444,
+              "neutro": 0,
+              "exemplo": {
+                "texto": "Cara a Aysha gritando com a Talitah e ninguém fez nada nem os meninos mds, só pelo ENTRETENIMENTO?",
+                "curtidas": 9682,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 3,
+              "nome": "Acusações de misoginia",
+              "descricao": "Os comentários apontam que Aysha, como homem, reproduz comportamentos misóginos e machistas contra Talitah, o que é visto como inaceitável.",
+              "mencoes": 391,
+              "pct": 9,
+              "positivo": 2,
+              "negativo": 389,
+              "neutro": 0,
+              "exemplo": {
+                "texto": "A Aysha é oficialmente a pior participante que já passou pelo corrida! Ela fala com muita agressividade e de maneira muito pessoal da Talitah. O pior é ver o elenco indo na onda desse homem surtado.",
+                "curtidas": 3027,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 1142,
+              "pct": 27,
+              "positivo": 100,
+              "negativo": 1024,
+              "neutro": 18,
+              "exemplo": {
+                "texto": "se a aysha sair hj eu abro um pack de ice e bebo sozinha em comemoração",
+                "curtidas": 1622,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 200,
+              "pct": 5,
+              "positivo": 8,
+              "negativo": 124,
+              "neutro": 68,
+              "exemplo": {
+                "texto": "talita fazendo publi aqui fora e a aysha so fazendo pronunciamento sobre as falas dela no programa",
+                "curtidas": 132,
+                "sentimento": "negativo"
+              }
+            }
+          ]
+        },
+        {
+          "nome": "Talitah Sampaio",
+          "resultado": "Flop",
+          "mencoes": 3931,
+          "positivo": 3251,
+          "negativo": 295,
+          "neutro": 385,
+          "saldo": 75.1972,
+          "elogio": {
+            "texto": "Dá pra ver que a Talita segura o choro toda hora, que desconfortavel",
+            "curtidas": 12655
+          },
+          "critica": {
+            "texto": "Não gostei doque a talitah falou da barbara, mas gnt falar que foi pesado????? A stefone colocou que a breia tinha que sair depois da breia colocar ela no top dela, EM QUE MUNDO ESSE POVO TA VIVENDO???",
+            "curtidas": 1226
+          },
+          "temas": [
+            {
+              "id": 3,
+              "nome": "Perseguição e bullying contra Talitah",
+              "descricao": "Os espectadores relatam que Talitah sofre um efeito manada, sendo alvo constante de ataques, implicâncias e isolamento por parte dos outros competidores.",
+              "mencoes": 1080,
+              "pct": 27,
+              "positivo": 938,
+              "negativo": 39,
+              "neutro": 103,
+              "exemplo": {
+                "texto": "Deixaram ela só pra ela continuar atacando a Talita",
+                "curtidas": 3809,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 1,
+              "nome": "Agressividade e gritos de Aysha",
+              "descricao": "Os comentários apontam que Aysha grita com Talitah, manda ela calar a boca e mantém uma postura agressiva e desrespeitosa.",
+              "mencoes": 462,
+              "pct": 12,
+              "positivo": 405,
+              "negativo": 12,
+              "neutro": 45,
+              "exemplo": {
+                "texto": "rivalidade que entrega reality é Talitah e Mattel. isso da Aysha é extremamente desconfortável e assustador… pesa totalmente o clima do programa.",
+                "curtidas": 7686,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 5,
+              "nome": "Resiliência e força de Talitah",
+              "descricao": "A torcida elogia a capacidade de Talitah de se manter firme, focada no jogo e sem se rebaixar, mesmo visivelmente abalada e triste com a situação.",
+              "mencoes": 381,
+              "pct": 10,
+              "positivo": 376,
+              "negativo": 2,
+              "neutro": 3,
+              "exemplo": {
+                "texto": "Dá pra ver que a Talita segura o choro toda hora, que desconfortavel",
+                "curtidas": 12655,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 2,
+              "nome": "Omissão dos apresentadores e elenco",
+              "descricao": "A torcida critica o fato de Edu, Fih e os outros participantes presenciarem os ataques contra Talitah e não intervirem ou defenderem a competidora.",
+              "mencoes": 376,
+              "pct": 10,
+              "positivo": 348,
+              "negativo": 1,
+              "neutro": 27,
+              "exemplo": {
+                "texto": "Cara a Aysha gritando com a Talitah e ninguém fez nada nem os meninos mds, só pelo ENTRETENIMENTO?",
+                "curtidas": 9682,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 4,
+              "nome": "Misoginia no tratamento com Talitah",
+              "descricao": "Os comentários destacam que o comportamento de Aysha e outros participantes reflete uma misoginia inaceitável, tratando Talitah de forma inferior por ser mulher.",
+              "mencoes": 290,
+              "pct": 7,
+              "positivo": 278,
+              "negativo": 1,
+              "neutro": 11,
+              "exemplo": {
+                "texto": "eu acompanho o cdb desde do ano 3 e nunca vi episódios tão pesados. é um desconforto enorme o que os participantes estão fazendo com a talitah. não preciso nem comentar a misognia escancarada, principalmente na aysha.…",
+                "curtidas": 2616,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 946,
+              "pct": 24,
+              "positivo": 802,
+              "negativo": 104,
+              "neutro": 40,
+              "exemplo": {
+                "texto": "Se a Talita sair nem perco meu tempo assistindo o EP até o final",
+                "curtidas": 1460,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 396,
+              "pct": 10,
+              "positivo": 104,
+              "negativo": 136,
+              "neutro": 156,
+              "exemplo": {
+                "texto": "Não gostei doque a talitah falou da barbara, mas gnt falar que foi pesado????? A stefone colocou que a breia tinha que sair depois da breia colocar ela no top dela, EM QUE MUNDO ESSE POVO TA VIVENDO???",
+                "curtidas": 1226,
+                "sentimento": "negativo"
+              }
+            }
+          ]
+        },
+        {
+          "nome": "Matthel",
+          "resultado": "Eliminado",
+          "mencoes": 619,
+          "positivo": 189,
+          "negativo": 318,
+          "neutro": 112,
+          "saldo": -20.8401,
+          "elogio": {
+            "texto": "rivalidade que entrega reality é Talitah e Mattel. isso da Aysha é extremamente desconfortável e assustador… pesa totalmente o clima do programa.",
+            "curtidas": 7686
+          },
+          "critica": {
+            "texto": "Duas certezas: 1. Aysha vai ser agressiva, grosseira e pesar o clima 2. Mattel vai prometer tudo, entregar nada e acabar chorando",
+            "curtidas": 1370
+          },
+          "temas": [
+            {
+              "id": 3,
+              "nome": "Desempenho ruim nas provas",
+              "descricao": "Os comentários afirmam que Matthel promete muito antes das provas, mas não entrega nada de qualidade e sempre acaba no flop.",
+              "mencoes": 161,
+              "pct": 26,
+              "positivo": 46,
+              "negativo": 96,
+              "neutro": 19,
+              "exemplo": {
+                "texto": "Duas certezas: 1. Aysha vai ser agressiva, grosseira e pesar o clima 2. Mattel vai prometer tudo, entregar nada e acabar chorando",
+                "curtidas": 1370,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 4,
+              "nome": "Rivalidade com Talitah",
+              "descricao": "Os comentários discutem a rivalidade entre Matthel e Talitah, variando entre quem acha a dinâmica divertida e quem critica a postura dele.",
+              "mencoes": 83,
+              "pct": 13,
+              "positivo": 16,
+              "negativo": 46,
+              "neutro": 21,
+              "exemplo": {
+                "texto": "rivalidade que entrega reality é Talitah e Mattel. isso da Aysha é extremamente desconfortável e assustador… pesa totalmente o clima do programa.",
+                "curtidas": 7686,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 2,
+              "nome": "Choro e vitimismo constante",
+              "descricao": "Os comentários criticam Matthel por chorar em todos os episódios e se colocar no papel de vítima ao invés de entregar resultados.",
+              "mencoes": 44,
+              "pct": 7,
+              "positivo": 1,
+              "negativo": 40,
+              "neutro": 3,
+              "exemplo": {
+                "texto": "59:39 dia 101 Mathel chorando kskskskk",
+                "curtidas": 22,
+                "sentimento": "neutro"
+              }
+            },
+            {
+              "id": 1,
+              "nome": "Dicas de maquiagem para Sttefone",
+              "descricao": "Os comentários destacam que Matthel foi criativo e deu as dicas que garantiram o sucesso da maquiagem de Sthe na prova.",
+              "mencoes": 40,
+              "pct": 6,
+              "positivo": 21,
+              "negativo": 10,
+              "neutro": 9,
+              "exemplo": {
+                "texto": "O matthel é TÃO criativo que a ideia dele norteou muito o que a stephone fez, queria muito que ele conseguisse trazer pra gente oq ele pensa. Enfim, a nossa Jordan da temporada.",
+                "curtidas": 581,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 201,
+              "pct": 32,
+              "positivo": 96,
+              "negativo": 93,
+              "neutro": 12,
+              "exemplo": {
+                "texto": "Poxa to triste de descobrir que a Bárbara é meio mean girl que nem o Matthel. Poxa queria tanto ela campeã mas achei isso meio “será que eu gosto dela mesmo depois disso?”",
+                "curtidas": 382,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 90,
+              "pct": 15,
+              "positivo": 9,
+              "negativo": 33,
+              "neutro": 48,
+              "exemplo": {
+                "texto": "Não entendo isso de não tirarem a Aysha. Independentemente de ela e o Matthel terem sido melhores, o erro de briefing ainda foi responsabilidade dos dois, colocando-os, sim, na possibilidade de poderem sair por erro…",
+                "curtidas": 271,
+                "sentimento": "neutro"
+              }
+            }
+          ]
+        },
+        {
+          "nome": "Latyffa Romayale",
+          "resultado": "Flop",
+          "mencoes": 509,
+          "positivo": 109,
+          "negativo": 310,
+          "neutro": 90,
+          "saldo": -39.4892,
+          "elogio": {
+            "texto": "Ai gente, vcs ameaçando parar de ver se a Sampaio sair... ela nem é essa Coca cola. Também não curto a Aysha, inclusive, espero que saia em seguida, mas a Talitah flopou muito. Latyfah e Bárbara entregam muito mais do que essas duas chatas.",
+            "curtidas": 6
+          },
+          "critica": {
+            "texto": "Cara, eu juro que não entendo. A Jhenny e Latyffa jogaram e prejudicaram os outros e não levam hate. A Thalita faz a mesma coisa e ela é considerada “jogadora suja”. E olha que a desvantagem que ela deu na última prova literalmente não prejudicou NINGUÉM. A desvantagem resultou na prova com maior desempenho. Juro. Eu…",
+            "curtidas": 720
+          },
+          "temas": [
+            {
+              "id": 2,
+              "nome": "Favorecimento e parcialidade dos jurados",
+              "descricao": "A torcida aponta que a permanência de Latyffa no programa foi injusta, baseada em sua trajetória anterior e não na qualidade do vídeo apresentado no episódio.",
+              "mencoes": 122,
+              "pct": 24,
+              "positivo": 10,
+              "negativo": 99,
+              "neutro": 13,
+              "exemplo": {
+                "texto": "Cara, eu juro que não entendo. A Jhenny e Latyffa jogaram e prejudicaram os outros e não levam hate. A Thalita faz a mesma coisa e ela é considerada “jogadora suja”. E olha que a desvantagem que ela deu na última prova…",
+                "curtidas": 720,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 1,
+              "nome": "Vídeo do flop difícil de entender",
+              "descricao": "Os comentários criticam a edição do vídeo da Latyffa, afirmando que a voz acelerada e o excesso de gritaria tornaram o conteúdo confuso e impossível de entender.",
+              "mencoes": 102,
+              "pct": 20,
+              "positivo": 10,
+              "negativo": 84,
+              "neutro": 8,
+              "exemplo": {
+                "texto": "E outra, eu não acho que a latyffa deveria ter ganhado não, tinha momentos que eu nem entendia oq ela falava",
+                "curtidas": 262,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 3,
+              "nome": "Conflito com Talitah",
+              "descricao": "Os espectadores reprovam a postura de Latyffa ao acusar Talitah de se vitimizar, considerando o ataque gratuito e influenciado pelo comportamento do restante do elenco.",
+              "mencoes": 48,
+              "pct": 9,
+              "positivo": 3,
+              "negativo": 41,
+              "neutro": 4,
+              "exemplo": {
+                "texto": "Pois é, achei tao sem noção a fala da Latyffa.",
+                "curtidas": 139,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 4,
+              "nome": "Desvantagem dada a Matthel",
+              "descricao": "Os comentários questionam a estratégia de Latyffa ao dar desvantagem para Matthel, apontando falta de justificativa clara e incoerência no jogo dela.",
+              "mencoes": 21,
+              "pct": 4,
+              "positivo": 1,
+              "negativo": 14,
+              "neutro": 6,
+              "exemplo": {
+                "texto": "Engraçado que a latyfa dando desvantagem nao é jogo sujo, nao é sabotagem...",
+                "curtidas": 127,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 129,
+              "pct": 25,
+              "positivo": 75,
+              "negativo": 49,
+              "neutro": 5,
+              "exemplo": {
+                "texto": "Eu pensei o mesmo, se Talitah sair eu paro de assistir, e ela nem era minha torcida, eu torcia pela Lattyfah, mas essa misoginia, bullying e perseguição estão matando o programa",
+                "curtidas": 236,
+                "sentimento": "neutro"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 87,
+              "pct": 17,
+              "positivo": 10,
+              "negativo": 23,
+              "neutro": 54,
+              "exemplo": {
+                "texto": "Coisas inexplicáveis desse episódio: - Não eliminarem a Aysha, jogando toda a culpa da dupla estar no flop no Matthel; - Fih e Edu verem um homem de peruca gritando, xingando e mandando uma mulher calar a boca e não…",
+                "curtidas": 89,
+                "sentimento": "negativo"
+              }
+            }
+          ]
+        },
+        {
+          "nome": "Bárbara Freitas",
+          "resultado": "Salvo",
+          "mencoes": 320,
+          "positivo": 65,
+          "negativo": 192,
+          "neutro": 63,
+          "saldo": -39.6875,
+          "elogio": {
+            "texto": "Pra mim o da Bárbara era oq mais remetia a comida dela, fora ter colocado o plus da boca de caveira, remetendo a caveira mexicana. Ela merecia ter ganhando essa",
+            "curtidas": 51
+          },
+          "critica": {
+            "texto": "Eu nn entendo a Barbara ter ficado tão afetada com a Talitah falar que queria que ela saísse por ESTRATÉGIA DE JOGO sendo que ela admitiu que nn queria fazer dupla com a Talitah, ou seja, não eram tão próximas assim. Eu acho que ela tá sendo mais uma seguidora do efeito manada de odiar a Talitah por nada.",
+            "curtidas": 606
+          },
+          "temas": [
+            {
+              "id": 1,
+              "nome": "Ataque à Talitah no episódio",
+              "descricao": "Os comentários criticam Bárbara por se juntar ao grupo para atacar Talitah após uma fala sobre estratégia de jogo.",
+              "mencoes": 71,
+              "pct": 22,
+              "positivo": 8,
+              "negativo": 52,
+              "neutro": 11,
+              "exemplo": {
+                "texto": "A barbara até gostava dela mais tá indo na conversa dos outros atacando a talittah , tá bem constrangedor ver esse bullying contra talittah",
+                "curtidas": 380,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 3,
+              "nome": "Falsidade com Talitah",
+              "descricao": "Os comentários apontam que Bárbara agia como amiga de Talitah, mas nunca a defendeu e revelou falsidade ao se voltar contra ela.",
+              "mencoes": 43,
+              "pct": 13,
+              "positivo": 2,
+              "negativo": 36,
+              "neutro": 5,
+              "exemplo": {
+                "texto": "A suposta amiga Barbara, sendo tao infantil e agressiva quanto os outros.",
+                "curtidas": 265,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 2,
+              "nome": "Falta de personalidade e manada",
+              "descricao": "Os comentários acusam Bárbara de ser Maria vai com as outras e seguir a opinião de Aysha sem ter posicionamento próprio.",
+              "mencoes": 35,
+              "pct": 11,
+              "positivo": 2,
+              "negativo": 30,
+              "neutro": 3,
+              "exemplo": {
+                "texto": "Eu nn entendo a Barbara ter ficado tão afetada com a Talitah falar que queria que ela saísse por ESTRATÉGIA DE JOGO sendo que ela admitiu que nn queria fazer dupla com a Talitah, ou seja, não eram tão próximas assim. Eu…",
+                "curtidas": 606,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 98,
+              "pct": 31,
+              "positivo": 37,
+              "negativo": 57,
+              "neutro": 4,
+              "exemplo": {
+                "texto": "Poxa to triste de descobrir que a Bárbara é meio mean girl que nem o Matthel. Poxa queria tanto ela campeã mas achei isso meio “será que eu gosto dela mesmo depois disso?”",
+                "curtidas": 382,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 73,
+              "pct": 23,
+              "positivo": 16,
+              "negativo": 17,
+              "neutro": 40,
+              "exemplo": {
+                "texto": "Não gostei doque a talitah falou da barbara, mas gnt falar que foi pesado????? A stefone colocou que a breia tinha que sair depois da breia colocar ela no top dela, EM QUE MUNDO ESSE POVO TA VIVENDO???",
+                "curtidas": 1226,
+                "sentimento": "neutro"
+              }
+            }
+          ]
+        },
+        {
+          "nome": "Jheny Albano",
+          "resultado": "Eliminado",
+          "mencoes": 310,
+          "positivo": 133,
+          "negativo": 135,
+          "neutro": 42,
+          "saldo": -0.6452,
+          "elogio": {
+            "texto": "cara tirar o Mattel e a Jenny pra manter a Aysha é difícil hein? caraca",
+            "curtidas": 98
+          },
+          "critica": {
+            "texto": "essa jheny é completamente maria vai com as outras, no epsódio passado tava defendendo a talitah",
+            "curtidas": 3311
+          },
+          "temas": [
+            {
+              "id": 2,
+              "nome": "Desempenho na prova do flop",
+              "descricao": "A torcida afirma que o vídeo de Jheny foi superior ao de Latyffa e merecia ter sido salvo pelos jurados.",
+              "mencoes": 84,
+              "pct": 27,
+              "positivo": 72,
+              "negativo": 8,
+              "neutro": 4,
+              "exemplo": {
+                "texto": "O vídeo da latifa estava péssimo comparado ao da Jheny. As vezes da a sensação que os meninos salvam algumas pessoas do flop pela trajetória do programa e não pela prova do flop em si.",
+                "curtidas": 55,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 3,
+              "nome": "Personalidade influenciável",
+              "descricao": "Os espectadores apontam que Jheny não sustenta suas opiniões e segue o efeito manada dos outros participantes.",
+              "mencoes": 27,
+              "pct": 9,
+              "positivo": 2,
+              "negativo": 23,
+              "neutro": 2,
+              "exemplo": {
+                "texto": "O que aconteceu com a Jheny? Achei que ela ia ficar do lado da Talitah, ou pelo menos ter mais empatia com ela depois do ep 4, mas já chegou dando a maior desvantagem pra ela. A mais manipulável de todos os…",
+                "curtidas": 31,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 1,
+              "nome": "Incoerência com Talitah",
+              "descricao": "Os comentários criticam Jheny por ter defendido Thalita em episódios anteriores e, logo depois, tê-la enviado para o flop.",
+              "mencoes": 24,
+              "pct": 8,
+              "positivo": 0,
+              "negativo": 20,
+              "neutro": 4,
+              "exemplo": {
+                "texto": "essa jheny é completamente maria vai com as outras, no epsódio passado tava defendendo a talitah",
+                "curtidas": 3311,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 102,
+              "pct": 33,
+              "positivo": 52,
+              "negativo": 49,
+              "neutro": 1,
+              "exemplo": {
+                "texto": "cara tirar o Mattel e a Jenny pra manter a Aysha é difícil hein? caraca",
+                "curtidas": 98,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 73,
+              "pct": 24,
+              "positivo": 7,
+              "negativo": 35,
+              "neutro": 31,
+              "exemplo": {
+                "texto": "Cara, eu juro que não entendo. A Jhenny e Latyffa jogaram e prejudicaram os outros e não levam hate. A Thalita faz a mesma coisa e ela é considerada “jogadora suja”. E olha que a desvantagem que ela deu na última prova…",
+                "curtidas": 720,
+                "sentimento": "negativo"
+              }
+            }
+          ]
+        },
+        {
+          "nome": "Sttefone",
+          "resultado": "Venceu",
+          "mencoes": 237,
+          "positivo": 61,
+          "negativo": 123,
+          "neutro": 53,
+          "saldo": -26.1603,
+          "elogio": {
+            "texto": "1:00:40 - Talitah genuinamente feliz pela Stte... 🥹",
+            "curtidas": 8
+          },
+          "critica": {
+            "texto": "Não gostei doque a talitah falou da barbara, mas gnt falar que foi pesado????? A stefone colocou que a breia tinha que sair depois da breia colocar ela no top dela, EM QUE MUNDO ESSE POVO TA VIVENDO???",
+            "curtidas": 1226
+          },
+          "temas": [
+            {
+              "id": 1,
+              "nome": "Vitória injusta na prova",
+              "descricao": "Os comentários questionam a vitória de Sttefone, afirmando que a peruca não remetia ao tema hambúrguer e que o trabalho estava inferior ao de outros participantes.",
+              "mencoes": 82,
+              "pct": 35,
+              "positivo": 12,
+              "negativo": 61,
+              "neutro": 9,
+              "exemplo": {
+                "texto": "Eu ainda não entendi, os meninos prometeram que seria o melhor episódio... Tô esperando esse melhor pq Aysha não foi eliminada, prova com tema besta parecendo prova de Flop, Thalitah sendo obviamente colocada pro Flop…",
+                "curtidas": 535,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 3,
+              "nome": "Ideias de maquiagem do Matthel",
+              "descricao": "Muitos espectadores afirmam que o sucesso da maquiagem de Sttefone se deve exclusivamente às dicas dadas por Matthel, e não ao talento dela.",
+              "mencoes": 38,
+              "pct": 16,
+              "positivo": 11,
+              "negativo": 9,
+              "neutro": 18,
+              "exemplo": {
+                "texto": "O matthel é TÃO criativo que a ideia dele norteou muito o que a stephone fez, queria muito que ele conseguisse trazer pra gente oq ele pensa. Enfim, a nossa Jordan da temporada.",
+                "curtidas": 581,
+                "sentimento": "neutro"
+              }
+            },
+            {
+              "id": 2,
+              "nome": "Logo da marca mal posicionada",
+              "descricao": "A torcida aponta que Sttefone descumpriu o briefing ao deixar a logo do patrocinador cortada, invertida ou escondida, criticando a incoerência dos jurados.",
+              "mencoes": 27,
+              "pct": 11,
+              "positivo": 1,
+              "negativo": 21,
+              "neutro": 5,
+              "exemplo": {
+                "texto": "​ exatamente, passando pano demais pra coisas descabiveis, e claro, a régua pra uns diferente da régua pra outros.... A Ste deixou a logotipo de lado e metade coberta, ninguém criticou isso, a Talita recebeu um aviso…",
+                "curtidas": 26,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 4,
+              "nome": "Escolha de Jheny para o flop",
+              "descricao": "Os comentários discutem a decisão de Sttefone de colocar Jhenny no Flop, vendo isso como uma estratégia de jogo ou uma forma de finalmente aparecer no reality.",
+              "mencoes": 14,
+              "pct": 6,
+              "positivo": 4,
+              "negativo": 3,
+              "neutro": 7,
+              "exemplo": {
+                "texto": "Nossa que engracado, agora todo mundo resolveu jogar ne Escolheram o matthel pq ele disse que tinha ido bem na prova anterior Escolheram a steffane pq ela era boa nas perucas Mas a talita fala isso e é NOSSA,NAO! NAO…",
+                "curtidas": 3,
+                "sentimento": "neutro"
+              }
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 48,
+              "pct": 20,
+              "positivo": 26,
+              "negativo": 18,
+              "neutro": 4,
+              "exemplo": {
+                "texto": "se observar bem, a Latyfah e Steffone são aquelas pessoas que age de forma sorrateira, é divertida, expansiva, finge amizade com todo mundo, mas é só falsidade disfarçada, na primeira oportunidade tá falando mal da…",
+                "curtidas": 192,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 28,
+              "pct": 12,
+              "positivo": 7,
+              "negativo": 11,
+              "neutro": 10,
+              "exemplo": {
+                "texto": "Não gostei doque a talitah falou da barbara, mas gnt falar que foi pesado????? A stefone colocou que a breia tinha que sair depois da breia colocar ela no top dela, EM QUE MUNDO ESSE POVO TA VIVENDO???",
+                "curtidas": 1226,
+                "sentimento": "negativo"
+              }
+            }
+          ]
+        },
+        {
+          "nome": "Gabriel Queiroz",
+          "resultado": "Salvo",
+          "mencoes": 164,
+          "positivo": 96,
+          "negativo": 16,
+          "neutro": 52,
+          "saldo": 48.7805,
+          "elogio": {
+            "texto": "Nao consigo torcer pra ninguem alem da talita. talvez o gabriel um pouco, mas fora eles ninguem que ganhe vai ser satisfatorio. Todo mundo observando e nao consegue ver a maldade que esta acontecendo, so faz pensar que todos estao sendo maus. Ate porque nao se posicionar, nao defender, ser omisso tambem eh uma forma…",
+            "curtidas": 57
+          },
+          "critica": {
+            "texto": "Gabriel, Bárbara e Latyfa estão agindo como pessoas totalmente alienadas e sem personalidade, apenas reproduzindo o efeito manada iniciado pela Aysha.",
+            "curtidas": 64
+          },
+          "temas": [
+            {
+              "id": 1,
+              "nome": "Injustiça na vitória da prova",
+              "descricao": "Os comentários afirmam que Gabriel merecia vencer a prova de maquiagem e peruca, criticando a vitória de Sthefane por falta de semelhança com o tema hambúrguer.",
+              "mencoes": 38,
+              "pct": 23,
+              "positivo": 34,
+              "negativo": 4,
+              "neutro": 0,
+              "exemplo": {
+                "texto": "fora que já dispensaram a thalita na cara dela antes mesmo de darem os resultados e isso compromete a linha do programa, e o dela foi realmente o mais interessante e eles nem tiveram mt oq criticar vei o da Ste parecia…",
+                "curtidas": 22,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 2,
+              "nome": "Fala de que Latyffa poupou Gabriel",
+              "descricao": "Os comentários comentam de forma recorrente sobre o interesse romântico de Latyffa em Gabriel e o fato de ele ter se envolvido com Breia.",
+              "mencoes": 33,
+              "pct": 20,
+              "positivo": 8,
+              "negativo": 0,
+              "neutro": 25,
+              "exemplo": {
+                "texto": "Coisas inexplicáveis desse episódio: - Não eliminarem a Aysha, jogando toda a culpa da dupla estar no flop no Matthel; - Fih e Edu verem um homem de peruca gritando, xingando e mandando uma mulher calar a boca e não…",
+                "curtidas": 89,
+                "sentimento": "neutro"
+              }
+            },
+            {
+              "id": 3,
+              "nome": "Influência de Aysha no elenco",
+              "descricao": "Os comentários criticam Gabriel e outros participantes por seguirem as opiniões de Aysha e se deixarem levar por um efeito manada contra Talitah.",
+              "mencoes": 14,
+              "pct": 9,
+              "positivo": 6,
+              "negativo": 7,
+              "neutro": 1,
+              "exemplo": {
+                "texto": "Gabriel, Bárbara e Latyfa estão agindo como pessoas totalmente alienadas e sem personalidade, apenas reproduzindo o efeito manada iniciado pela Aysha.",
+                "curtidas": 64,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 4,
+              "nome": "Cobrança para Gabriel acordar",
+              "descricao": "Os comentários mencionam que outros participantes pressionam Gabriel a ser mais agressivo ou se posicionar mais no jogo, enquanto a torcida defende seu desempenho técnico.",
+              "mencoes": 10,
+              "pct": 6,
+              "positivo": 6,
+              "negativo": 2,
+              "neutro": 2,
+              "exemplo": {
+                "texto": "15:16 ai gente todo dia isso pqp, só falta algm mandar o gabriel acordar que já gabarita",
+                "curtidas": 7,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 38,
+              "pct": 23,
+              "positivo": 36,
+              "negativo": 1,
+              "neutro": 1,
+              "exemplo": {
+                "texto": "Lattyfa e Gabriel merecem estar na final. Ícones que eu amo",
+                "curtidas": 6,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 31,
+              "pct": 19,
+              "positivo": 6,
+              "negativo": 2,
+              "neutro": 23,
+              "exemplo": {
+                "texto": "e não foi a barbara que tirou tempo do gabriel mesmo sendo amiga dele? se passou demaissss",
+                "curtidas": 97,
+                "sentimento": "neutro"
+              }
+            }
+          ]
+        },
+        {
+          "nome": "Paizinho dos Looks",
+          "resultado": null,
+          "mencoes": 49,
+          "positivo": 5,
+          "negativo": 17,
+          "neutro": 27,
+          "saldo": -24.4898,
+          "elogio": {
+            "texto": "Eu estou muito decepcionada. Não apenas com os meninos do Diva mas tambem com Lorelay Fox, com DiaTV, com todos os outros participantes que eu nao sigo nenhum apenas a Talitah para dar apoio a ela e na carreira dela mesmo que não ganhe. É um absurdo terem dado um chapisco no Paizinho dos looks que teve uma crise de…",
+            "curtidas": 11
+          },
+          "critica": {
+            "texto": "Engraçado que no Paizinho o Edu soube dar um fecho.",
+            "curtidas": 274
+          },
+          "temas": [
+            {
+              "id": 2,
+              "nome": "Comparação de tratamento com Aysha",
+              "descricao": "Os espectadores comparam o sermão que Paizinho recebeu dos apresentadores por desistir com a falta de punição para o comportamento agressivo de Aysha com Talitah.",
+              "mencoes": 14,
+              "pct": 29,
+              "positivo": 2,
+              "negativo": 4,
+              "neutro": 8,
+              "exemplo": {
+                "texto": "paizinho recebeu esculacho por muito menos, mas gritar com uma mulher é aceitável né ?!... inacreditável",
+                "curtidas": 960,
+                "sentimento": "neutro"
+              }
+            },
+            {
+              "id": 3,
+              "nome": "Frase não vou de Paizinho",
+              "descricao": "Os participantes e o público usam a expressão não vou de Paizinho como referência ao ato de desistir de uma prova ou situação difícil.",
+              "mencoes": 11,
+              "pct": 22,
+              "positivo": 0,
+              "negativo": 6,
+              "neutro": 5,
+              "exemplo": {
+                "texto": "1:09:14 KKKKKKKKKKKK ir de paizinho 😅",
+                "curtidas": 16,
+                "sentimento": "neutro"
+              }
+            },
+            {
+              "id": 1,
+              "nome": "Desistência na prova de maquiagem",
+              "descricao": "Os comentários discutem a decisão de Paizinho de não finalizar a maquiagem de Ana Mary B e como isso foi interpretado como uma desistência.",
+              "mencoes": 10,
+              "pct": 20,
+              "positivo": 1,
+              "negativo": 3,
+              "neutro": 6,
+              "exemplo": {
+                "texto": "Engraçado que no Paizinho o Edu soube dar um fecho.",
+                "curtidas": 274,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 6,
+              "pct": 12,
+              "positivo": 2,
+              "negativo": 1,
+              "neutro": 3,
+              "exemplo": {
+                "texto": "Preferia uma segunda chance até pro paizinho do q a Aysha mds",
+                "curtidas": 5952,
+                "sentimento": "neutro"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 8,
+              "pct": 16,
+              "positivo": 0,
+              "negativo": 3,
+              "neutro": 5,
+              "exemplo": {
+                "texto": "O corrida deveria ter critérios de eliminação por comportamento agressivo, assim como o BBB, por exemplo. Não está havendo nem ao menos advertência verbal para os comportamentos abusivos da Aysha. Hj eu tive vontade de…",
+                "curtidas": 62,
+                "sentimento": "neutro"
+              }
+            }
+          ]
+        },
+        {
+          "nome": "Breia",
+          "resultado": null,
+          "mencoes": 44,
+          "positivo": 16,
+          "negativo": 10,
+          "neutro": 18,
+          "saldo": 13.6364,
+          "elogio": {
+            "texto": "que papelão hei meninos ?! por muito menos a breia foi eliminada, por tbm um detalhe, que apesar de ser essencial, poderiam ter dado outra oportunidade",
+            "curtidas": 8
+          },
+          "critica": {
+            "texto": "Duas coisas que não entendi muito nas tomadas de decisões dos meninos: 1. O Mathel e a Breia não serem eliminados em dupla por ERRO de briefing, uma vez que, NO FLOP, esse é um critério de ELIMINAÇÃO. 2. A Stefone ganhar com o logo deitado em 90 graus. A Talitah inverteu o logo e repararam, mas para a Stefone não…",
+            "curtidas": 1
+          },
+          "temas": [
+            {
+              "id": 1,
+              "nome": "Eliminação injusta por erro de briefing",
+              "descricao": "Os comentários questionam por que a Breia foi eliminada por erro de briefing enquanto outros participantes receberam segundas chances pelo mesmo motivo.",
+              "mencoes": 13,
+              "pct": 30,
+              "positivo": 9,
+              "negativo": 2,
+              "neutro": 2,
+              "exemplo": {
+                "texto": "Falaram tanto que a Breia não sabia fazer nada mas o Mattel é PIOR !!! Fala muito e nunca entrega nada. Decepcionante vocês terem dado mais uma chance pra Aysha, não foi merecido e todos sabem disso",
+                "curtidas": 9,
+                "sentimento": "neutro"
+              }
+            },
+            {
+              "id": 2,
+              "nome": "Cena de Breia com Gabriel",
+              "descricao": "Os comentários mencionam o envolvimento amoroso entre Breia e Gabriel durante o episódio, muitas vezes contrastando com o interesse de outros participantes.",
+              "mencoes": 8,
+              "pct": 18,
+              "positivo": 0,
+              "negativo": 0,
+              "neutro": 8,
+              "exemplo": {
+                "texto": "A Talita para os outros competidores depois desse episódio \"O senhor não me dirruba\". Teremos mais beijos da Breia 💋💋💋",
+                "curtidas": 6,
+                "sentimento": "neutro"
+              }
+            },
+            {
+              "id": 3,
+              "nome": "Fala de Breia na prévia do episódio 7",
+              "descricao": "Os comentários expressam choque e críticas sobre uma fala ou intenção da Breia relacionada à prática de blackface.",
+              "mencoes": 6,
+              "pct": 14,
+              "positivo": 0,
+              "negativo": 6,
+              "neutro": 0,
+              "exemplo": null
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 10,
+              "pct": 23,
+              "positivo": 7,
+              "negativo": 1,
+              "neutro": 2,
+              "exemplo": {
+                "texto": "Vamos Breia ❤❤",
+                "curtidas": 2,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 7,
+              "pct": 16,
+              "positivo": 0,
+              "negativo": 1,
+              "neutro": 6,
+              "exemplo": {
+                "texto": "Não gostei doque a talitah falou da barbara, mas gnt falar que foi pesado????? A stefone colocou que a breia tinha que sair depois da breia colocar ela no top dela, EM QUE MUNDO ESSE POVO TA VIVENDO???",
+                "curtidas": 1226,
+                "sentimento": "neutro"
+              }
+            }
+          ]
+        },
+        {
+          "nome": "Peter Poc",
+          "resultado": null,
+          "mencoes": 33,
+          "positivo": 20,
+          "negativo": 8,
+          "neutro": 5,
+          "saldo": 36.3636,
+          "elogio": {
+            "texto": "Era melhor ter salvo a peter poc no primeiro episódio",
+            "curtidas": 212
+          },
+          "critica": {
+            "texto": "Peter Poc isso é culpa sua",
+            "curtidas": 5
+          },
+          "temas": [
+            {
+              "id": 1,
+              "nome": "Repescagem e retorno ao jogo",
+              "descricao": "Os comentários expressam torcida ou desaprovação sobre a possível volta de Peter Poc ao reality na repescagem.",
+              "mencoes": 15,
+              "pct": 45,
+              "positivo": 11,
+              "negativo": 3,
+              "neutro": 1,
+              "exemplo": {
+                "texto": "Tiraram o Peter Poc para deixar a Aysha. Queremos INJUSTIÇA!!!!!!!!!",
+                "curtidas": 7,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 2,
+              "nome": "Desempenho na prova da saladinha",
+              "descricao": "Os espectadores comparam o trabalho de outros participantes com a prova de salada feita por Peter Poc no primeiro episódio.",
+              "mencoes": 5,
+              "pct": 15,
+              "positivo": 2,
+              "negativo": 1,
+              "neutro": 2,
+              "exemplo": {
+                "texto": "37:38 Amg, custava fazer um cupkake de chocolate? kkkkk moh saladinha do Peter Poc 😂",
+                "curtidas": 8,
+                "sentimento": "neutro"
+              }
+            },
+            {
+              "id": 3,
+              "nome": "Influência na rivalidade com Thalita",
+              "descricao": "Os comentários discutem se Peter Poc teria incentivado Aysha a odiar Thalita no início da competição.",
+              "mencoes": 2,
+              "pct": 6,
+              "positivo": 0,
+              "negativo": 1,
+              "neutro": 1,
+              "exemplo": {
+                "texto": "Vocês vão me perdoar, mas quando lembro do primeiro episódio, lembro que quem colocou esse fogo na aysha pra ODIAR a thalita, foi o Piter pock",
+                "curtidas": 2,
+                "sentimento": "negativo"
+              }
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 9,
+              "pct": 27,
+              "positivo": 7,
+              "negativo": 2,
+              "neutro": 0,
+              "exemplo": {
+                "texto": "Era melhor ter salvo a peter poc no primeiro episódio",
+                "curtidas": 212,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 2,
+              "pct": 6,
+              "positivo": 0,
+              "negativo": 1,
+              "neutro": 1,
+              "exemplo": {
+                "texto": "Peter Poc isso é culpa sua",
+                "curtidas": 5,
+                "sentimento": "negativo"
+              }
+            }
+          ]
+        },
+        {
+          "nome": "Rhanyane Garcia",
+          "resultado": null,
+          "mencoes": 30,
+          "positivo": 28,
+          "negativo": 0,
+          "neutro": 2,
+          "saldo": 93.3333,
+          "elogio": {
+            "texto": "Sim. A rany saiu pra aysha ficar, sendo que todo mundo sabia que a rany entregaria na prova de cola quente",
+            "curtidas": 245
+          },
+          "critica": null,
+          "temas": [
+            {
+              "id": 2,
+              "nome": "Comparação com permanência de Aysha",
+              "descricao": "Os espectadores questionam a justiça do programa ao manter Aysha após sucessivos erros enquanto Rhanyane foi eliminada.",
+              "mencoes": 11,
+              "pct": 37,
+              "positivo": 11,
+              "negativo": 0,
+              "neutro": 0,
+              "exemplo": {
+                "texto": "Sim. A rany saiu pra aysha ficar, sendo que todo mundo sabia que a rany entregaria na prova de cola quente",
+                "curtidas": 245,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 3,
+              "nome": "Expectativa de retorno na repescagem",
+              "descricao": "Os fãs expressam o desejo e a torcida para que Rhanyane seja a participante escolhida para retornar ao reality.",
+              "mencoes": 9,
+              "pct": 30,
+              "positivo": 9,
+              "negativo": 0,
+              "neutro": 0,
+              "exemplo": {
+                "texto": "Rhany tem q voltar",
+                "curtidas": 0,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 1,
+              "nome": "Eliminação por falha no aplicativo",
+              "descricao": "Os comentários apontam que a eliminação de Rhanyane foi injusta pois ocorreu devido a um erro técnico no aplicativo de edição.",
+              "mencoes": 3,
+              "pct": 10,
+              "positivo": 3,
+              "negativo": 0,
+              "neutro": 0,
+              "exemplo": {
+                "texto": "Achei injusto com os outros participantes que saíram nos flops anteriores!!!! Principalmente a Rhany caraaaaa nada haver essa decisão",
+                "curtidas": 11,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 98,
+              "nome": "Opinião geral, sem citar um momento",
+              "descricao": "Comentários que só declaram amor, torcida ou rejeição pela pessoa, sem dizer por quê.",
+              "mencoes": 3,
+              "pct": 10,
+              "positivo": 3,
+              "negativo": 0,
+              "neutro": 0,
+              "exemplo": {
+                "texto": "SALVASSE A RHANY SE FOSSE POR FORÇA DE VONTADE GENTE!!!",
+                "curtidas": 31,
+                "sentimento": "positivo"
+              }
+            },
+            {
+              "id": 0,
+              "nome": "Outros assuntos",
+              "descricao": "Comentários que não se encaixam nos outros temas.",
+              "mencoes": 4,
+              "pct": 13,
+              "positivo": 2,
+              "negativo": 0,
+              "neutro": 2,
+              "exemplo": {
+                "texto": "Nesse flop achei que a jeny ia ganha pra mi foi o melhor vídeo , enfim tomara que ela ou a ray ganha",
+                "curtidas": 5,
+                "sentimento": "positivo"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "avaliacao": {
@@ -6688,6 +8067,12 @@ window.DADOS = {
           5
         ],
         "texto": "No quinto episódio, o saldo ficou em −67, com 1.160 críticas em 1.499 menções. Ela e Matthel fizeram a live considerada a melhor pelas juradas, mas esqueceram as datas da promoção e foram direto para o flop. A torcida falou mais da relação dela com Talitah: o tema \"Perseguição obsessiva a Talitah\" teve 372 menções, quase todas críticas (314), e o comentário mais curtido sobre ela (14,6 mil curtidas) lembra que Aysha gostou de Talitah até ser mandada por ela ao flop no primeiro episódio. Ficou entre as duas últimas do flop, com Talitah."
+      },
+      {
+        "episodios": [
+          6
+        ],
+        "texto": "No sexto episódio, foi o nome mais citado da temporada até aqui (4.253 menções), com o pior saldo já registrado: −90, com 3.984 críticas. O comentário mais curtido sobre ela (25 mil curtidas) reclama que ela continuou no programa, e o tema \"Segunda chance injusta\" teve 1.098 menções, quase todas críticas (1.042). Outros 977 comentários criticam a forma como ela falou com Talitah, e 445 cobram os apresentadores por não terem interrompido a discussão. Ficou no top 3 da prova, mas nenhum dos temas da torcida sobre ela fala da prova."
       }
     ],
     "Breia": [
@@ -6742,6 +8127,12 @@ window.DADOS = {
           5
         ],
         "texto": "No quinto episódio, o saldo caiu de +58 para +35, mais pelas menções neutras (239 de 549) do que pelas críticas, que foram só 59. A maior parte da conversa sobre ela (255 menções) foi sobre Talitah dizer no lounge que queria a saída dela. Ela foi ao flop com Talitah e se salvou com a foto da garrafa, e parte da torcida achou que ela merecia vencer o flop no lugar de Matthel: o tema sobre a foto teve 75 menções, com 53 elogios. Em 73 comentários, ela e Talitah são elogiadas juntas."
+      },
+      {
+        "episodios": [
+          6
+        ],
+        "texto": "No sexto episódio, o saldo caiu de +35 para −40, com 192 críticas em 320 menções, a maior parte por causa da cobrança a Talitah no QG. Os temas sobre o ataque a Talitah (71 menções), falsidade com ela (43) e efeito manada (35) somam 118 críticas, e 63 comentários criticam Bárbara e elogiam Talitah na mesma frase. Sobre a prova, o elogio mais curtido diz que o taco dela era o que mais lembrava o prato."
       }
     ],
     "Gabriel Queiroz": [
@@ -6769,6 +8160,12 @@ window.DADOS = {
           5
         ],
         "texto": "No quinto episódio, teve o maior saldo do episódio (+48), com 195 elogios e 52 críticas em 298 menções. As juradas disseram que ele ficou como convidado na live com Sttefone, e duas cartas do correio deselegante cobraram que ele aparecesse mais. A torcida respondeu defendendo: o comentário mais curtido sobre ele (9,2 mil curtidas) diz que \"o povo confunde educação com falta de personalidade\", e o tema da cobrança para ele acordar teve 54 menções, com 40 elogios. Em 21 comentários, o elogio a ele vem junto de uma crítica a Jheny."
+      },
+      {
+        "episodios": [
+          6
+        ],
+        "texto": "No sexto episódio, teve o segundo maior saldo entre quem estava no jogo (+49), atrás só de Talitah, com 96 elogios e 16 críticas em 164 menções. Teve o prato trocado por Jheny e ficou no top 3, e 38 comentários, quase todos elogios a ele, questionam o resultado da prova. Outros 33 comentam a fala de Matthel e Sttefone de que Latyffa poupou Gabriel ao escolher a quem dar desvantagem."
       }
     ],
     "Jheny Albano": [
@@ -6796,6 +8193,12 @@ window.DADOS = {
           5
         ],
         "texto": "No quinto episódio, venceu a primeira prova dela, com Latyffa, mas teve o pior saldo entre quem não foi ao flop (−44), com 168 críticas em 255 menções. A crítica mais curtida (1,6 mil curtidas) é sobre ela ter tirado Talitah do pódio, e o tema de falsidade e mudanças de opinião teve 51 menções, quase todas críticas (46). Na live, parte da torcida achou que ela atrapalhou Latyffa."
+      },
+      {
+        "episodios": [
+          6
+        ],
+        "texto": "No sexto episódio, teve o melhor saldo dela desde a estreia, quase neutro (−1), com 133 elogios e 135 críticas em 310 menções. O tema mais citado é o react do flop (84 menções, 72 elogios): parte da torcida achou o vídeo dela melhor que o de Latyffa, que ficou. A crítica mais curtida (3,3 mil curtidas) diz que ela muda de lado, já que no episódio anterior defendia Talitah e neste a mandou direto para o flop. Foi eliminada junto com Matthel."
       }
     ],
     "Latyffa Romayale": [
@@ -6823,6 +8226,12 @@ window.DADOS = {
           5
         ],
         "texto": "No quinto episódio, venceu a prova com Jheny e teve saldo de +37, abaixo do +68 do episódio anterior, com 191 elogios e 79 críticas em 304 menções. A vitória dividiu a torcida: no tema sobre a live, foram 39 críticas e 27 elogios, com muita gente achando que outra dupla merecia mais. A crítica mais curtida (1,2 mil curtidas) é sobre ela dizer que Talitah \"doma\" Bárbara. Os elogios seguiram vindo do carisma: o mais curtido (1,8 mil) diz que ela é expansiva, mas respeita o espaço do outro."
+      },
+      {
+        "episodios": [
+          6
+        ],
+        "texto": "No sexto episódio, o saldo caiu de +37 para −39, com 310 críticas em 509 menções. O tema mais citado (122 menções, 99 críticas) diz que as juradas a favoreceram ao salvá-la no flop, e outros 102 comentários dizem que o react dela foi difícil de entender. Em 40 comentários, a crítica a ela vem junto de um elogio a Jheny, eliminada no lugar dela. O conflito com Talitah no QG rendeu 48 menções, quase todas críticas (41)."
       }
     ],
     "Matthel": [
@@ -6850,6 +8259,12 @@ window.DADOS = {
           5
         ],
         "texto": "No quinto episódio, o saldo subiu de −75 para −37, a maior alta entre quem segue no programa, com 499 críticas e 193 elogios em 824 menções. Ele fez com Aysha a melhor live, foi ao flop pelo erro de briefing e se salvou na prova da garrafa. O elogio mais curtido (9 mil curtidas) é de pena: diz que até quando ele ganha, ele perde. A carta em que chamou o jogo de Talitah de sujo foi o tema mais comentado sobre ele (130 menções). Em 75 comentários, ele e Aysha são elogiados juntos."
+      },
+      {
+        "episodios": [
+          6
+        ],
+        "texto": "No sexto episódio, o saldo subiu de −37 para −21, com 318 críticas em 619 menções. O tema mais citado é o desempenho nas provas (161 menções, 96 críticas), e o comentário crítico mais curtido (1,4 mil curtidas) diz que ele promete muito e entrega pouco. Ao mesmo tempo, 40 comentários falam das ideias de maquiagem que ele deu a Sttefone durante a pausa, e 37 criticam Aysha e elogiam Matthel na mesma frase. Foi eliminado junto com Jheny."
       }
     ],
     "Paizinho dos Looks": [
@@ -6928,6 +8343,12 @@ window.DADOS = {
           5
         ],
         "texto": "No quinto episódio, o saldo foi de −25, um pouco melhor que no episódio anterior (−37), com 121 críticas em 221 menções. O comentário mais curtido sobre ela (10,9 mil curtidas) diz que a maior planta da temporada é ela, não Gabriel. As juradas disseram que ela conduziu a live, e em 57 comentários ela e Gabriel são elogiados juntos."
+      },
+      {
+        "episodios": [
+          6
+        ],
+        "texto": "No sexto episódio, venceu a prova pela primeira vez, mas o saldo ficou em −26, com 123 críticas em 237 menções. O tema mais citado diz que a vitória foi injusta (82 menções, 61 críticas), 38 comentários lembram que a ideia da maquiagem veio de Matthel, e 27 apontam que a logo da marca ficou de lado na peruca dela."
       }
     ],
     "Talitah Sampaio": [
@@ -6955,6 +8376,12 @@ window.DADOS = {
           5
         ],
         "texto": "No quinto episódio, continuou sendo o nome mais citado (1.942 menções), mas o saldo caiu de +80 para +33, com 1.096 elogios e 453 críticas. A queda veio da fala no lounge, quando disse que gostaria que Bárbara saísse: o tema teve 234 menções, com 157 críticas e 33 elogios. Ao mesmo tempo, a torcida seguiu defendendo Talitah dos ataques de Aysha: são 298 comentários que criticam Aysha e elogiam Talitah na mesma frase, o par mais frequente da temporada até aqui. Foi para o flop com Bárbara e ficou entre as duas últimas, com Aysha."
+      },
+      {
+        "episodios": [
+          6
+        ],
+        "texto": "No sexto episódio, o saldo voltou a subir, de +33 para +75, com 3.251 elogios em 3.931 menções. A maior parte veio em defesa dela: o tema sobre perseguição e bullying contra Talitah teve 1.080 menções, com 938 elogios, e o comentário mais curtido sobre ela (12,7 mil curtidas) diz que dá para ver que ela segura o choro o tempo todo. São 1.156 comentários que criticam Aysha e elogiam Talitah na mesma frase, quase quatro vezes o recorde do episódio anterior. Foi direto para o flop e se salvou com o react."
       }
     ]
   },
@@ -6963,7 +8390,8 @@ window.DADOS = {
     "2": "O segundo episódio teve 7.481 comentários nas primeiras 48 horas, e um quarto das menções foi para Paizinho dos Looks (853). Ele desistiu no meio da prova do flop, que pedia para recriar a maquiagem da artista Ana Mary B, logo depois de Gabriel e Rhanyane rasparem as sobrancelhas. A desistência rendeu 155 críticas, e o discurso duro de Edu no fim apareceu em 193 menções. Na prova do gloss, Talitah Sampaio e Bárbara Freitas venceram com um produto que prometia aumentar os seios, um dos assuntos mais elogiados do episódio. Talitah também ganhou defesa contra o que a torcida chamou de perseguição do elenco. Matthel caiu para −51, com críticas espalhadas entre a discussão com Talitah sobre idade, a insistência em corrigi-la e a forma como tratou Breia, que sobrou sem dupla. Latyffa Romayale quase não teve críticas, e muita gente pediu que a DiaTV a contratasse como repórter.",
     "3": "O terceiro episódio teve 5.599 comentários nas primeiras 48 horas. Gabriel Queiroz venceu a prova de maquiagem artística mesmo com 50 minutos a menos e recebeu 541 elogios e nenhuma crítica, o maior saldo da temporada (+97). Os comentários sobre essa vitória somam mais de 38 mil curtidas, mais que qualquer outro assunto do episódio, e em 133 comentários do episódio Gabriel é elogiado junto com Bárbara Freitas, outro destaque da prova. O nome mais citado, porém, foi Aysha Pink (592 menções, saldo −71): 245 críticas questionam o destaque positivo que ela recebeu das juradas, e em 76 comentários a crítica a ela vem junto de um elogio a Latyffa Romayale, que a torcida queria no lugar. Breia caiu de +48 para −53 depois de ir direto para o flop com a maquiagem da uva. Talitah Sampaio manteve o saldo positivo (+45), com 130 elogios em defesa contra o que a torcida chama de perseguição do elenco. No flop, ainda sem resultado, 28 comentários criticam Breia e defendem Rhanyane ao mesmo tempo.",
     "4": "O quarto episódio teve 9.423 comentários nas primeiras 48 horas, o maior volume da temporada até aqui. Talitah venceu a prova de cola quente depois de passar a primeira hora amarrada a Jheny e foi citada 2.544 vezes, mais que qualquer participante em qualquer episódio, com saldo de +80. O comentário mais curtido do episódio (17,6 mil curtidas) lembra que ninguém do elenco apontou o look dela como o melhor. Muitos dos elogios a ela vêm junto de críticas a quem a enfrentou: são 129 comentários com Aysha, 128 com Matthel e 57 com Breia. Os três foram para o flop e terminaram com os piores saldos: Breia (−76), Matthel (−75) e Aysha (−71). Gabriel, vencedor da semana anterior, caiu de +97 para +34 depois de usar a vantagem de vencedor para amarrar Jheny e Talitah uma na outra. Latyffa (+68) e Bárbara (+58), as outras melhores da noite, seguiram bem avaliadas. Aysha venceu o flop, e entre Breia e Matthel, separados por pouco mais de um ponto, a torcida aponta Breia como quem deve sair.",
-    "5": "O quinto episódio teve 7.362 comentários nas primeiras 48 horas. A briga entre Aysha e Talitah dominou a conversa: são 298 comentários que criticam Aysha e elogiam Talitah na mesma frase, mais que qualquer par da temporada. Aysha teve 1.499 menções e saldo de −67, e o tema sobre a \"perseguição obsessiva\" dela a Talitah passou de 50 mil curtidas, o mais curtido do episódio. Talitah continuou a mais citada (1.942 menções), mas caiu de +80 para +33 depois de dizer no lounge que queria a saída de Bárbara. A prova também dividiu a torcida: Aysha e Matthel foram apontados como a melhor dupla, mas esqueceram as datas da promoção e foram ao flop, e a vitória de Latyffa e Jheny teve mais críticas que elogios no tema sobre a live. Gabriel, cobrado no correio deselegante por estar apagado, teve o maior saldo do episódio (+48). Matthel e Bárbara se salvaram no flop, e entre Aysha e Talitah, separadas por 100 pontos, a torcida aponta Aysha como quem deve sair."
+    "5": "O quinto episódio teve 7.362 comentários nas primeiras 48 horas. A briga entre Aysha e Talitah dominou a conversa: são 298 comentários que criticam Aysha e elogiam Talitah na mesma frase, mais que qualquer par da temporada. Aysha teve 1.499 menções e saldo de −67, e o tema sobre a \"perseguição obsessiva\" dela a Talitah passou de 50 mil curtidas, o mais curtido do episódio. Talitah continuou a mais citada (1.942 menções), mas caiu de +80 para +33 depois de dizer no lounge que queria a saída de Bárbara. A prova também dividiu a torcida: Aysha e Matthel foram apontados como a melhor dupla, mas esqueceram as datas da promoção e foram ao flop, e a vitória de Latyffa e Jheny teve mais críticas que elogios no tema sobre a live. Gabriel, cobrado no correio deselegante por estar apagado, teve o maior saldo do episódio (+48). Matthel e Bárbara se salvaram no flop, e entre Aysha e Talitah, separadas por 100 pontos, a torcida aponta Aysha como quem deve sair.",
+    "6": "O sexto episódio teve 15.338 comentários nas primeiras 48 horas, o dobro do quinto e o maior número da temporada. A segunda chance de Aysha e a nova discussão com Talitah dominaram a conversa: Aysha teve 4.253 menções e saldo de −90, o pior da temporada, e 1.156 comentários criticam Aysha e elogiam Talitah na mesma frase, quase quatro vezes o recorde do episódio anterior. O tema \"Segunda chance injusta\" teve 1.098 menções, e outros 445 comentários cobram os apresentadores por não terem interrompido a discussão. Talitah voltou a subir, de +33 para +75, com 3.931 menções, e o tema sobre a resiliência dela passou de 45 mil curtidas somadas. Bárbara, que cobrou Talitah no QG, caiu de +35 para −40. Na prova, Sttefone venceu, mas o tema mais citado sobre ela diz que a vitória foi injusta. No flop, parte da torcida achou o react de Jheny melhor que o de Latyffa, que ficou. Jheny e Matthel saíram no próprio episódio, então não há previsão para testar."
   },
   "ganchos": {
     "1": {
@@ -7035,6 +8463,20 @@ window.DADOS = {
       "Rhanyane Garcia": "já ter sido eliminada",
       "Paizinho dos Looks": "já ter desistido",
       "Peter Poc": "já ter sido eliminado"
+    },
+    "6": {
+      "Aysha Pink": "ganhar uma segunda chance e mandar Talitah ficar calada",
+      "Talitah Sampaio": "ir direto para o flop e se salvar com o react",
+      "Sttefone": "vencer a prova do editorial da 99Food",
+      "Gabriel Queiroz": "ficar no top 3 com o bobó de camarão",
+      "Bárbara Freitas": "cobrar Talitah pelo que ela disse no lounge",
+      "Latyffa Romayale": "ir ao flop por erro de briefing e se salvar",
+      "Jheny Albano": "trocar os pratos de Gabriel e Sttefone e ser eliminada",
+      "Matthel": "ser eliminado no flop junto com Jheny",
+      "Breia": "já ter sido eliminada",
+      "Rhanyane Garcia": "já ter sido eliminada",
+      "Paizinho dos Looks": "já ter desistido",
+      "Peter Poc": "já ter sido eliminado"
     }
   },
   "aconteceu": {
@@ -7042,7 +8484,8 @@ window.DADOS = {
     "2": "A prova foi em duplas: criar um gloss e vender a ideia às juradas e à convidada Camila Coutinho, como se elas fossem investidoras. Talitah e Bárbara venceram. Paizinho, Gabriel, Rhanyane e Jheny foram para o flop, a prova de eliminação, que pedia para reproduzir uma maquiagem de sobrancelhas raspadas. Paizinho desistiu no meio dela.",
     "3": "A prova foi individual: recriar, em até 3 horas, as maquiagens artísticas mais polêmicas de temporadas anteriores. Vencedoras da semana anterior, Talitah e Bárbara escolheram quatro colegas para começar com menos tempo. Gabriel perdeu 50 minutos e mesmo assim venceu. Breia, Talitah, Matthel e Rhanyane foram para o flop, a prova de eliminação, que pedia uma foto elegante sentada em um vaso sanitário. Matthel venceu o flop, e quem sai só é revelado no episódio 4.",
     "4": "Rhanyane foi a eliminada do flop do episódio 3, revelada logo na abertura. A prova da semana foi um baile de máscaras: criar look e máscara só com cola quente, em 2 horas, nas cores de um sabor sorteado. Como vencedor da semana anterior, Gabriel escolheu duas colegas para passar a primeira hora da prova amarradas uma à outra: Jheny e Talitah. Depois, as duas escolheram Latyffa e Matthel para ficarem amarrados por meia hora. Mesmo assim, Talitah venceu, com Latyffa e Bárbara entre as melhores. Matthel, Aysha e Breia foram para o flop, que pedia um vídeo publicitário em 40 minutos. Aysha venceu o flop, e quem sai entre Breia e Matthel só é revelado no episódio 5.",
-    "5": "Breia foi a eliminada do flop do episódio 4, revelada na abertura. Antes da prova, cada um escreveu um \"correio deselegante\" para um colega, e Matthel foi quem mais recebeu cartas. A prova principal foi em duplas, escolhidas por Talitah como vencedora da semana anterior: uma live de Black Friday do TikTok Shop, com 5 minutos para vender cinco produtos. Aysha e Matthel fizeram a melhor apresentação, mas esqueceram de dizer as datas da promoção e foram direto para o flop por erro de briefing. Latyffa e Jheny venceram e mandaram Talitah e Bárbara para o flop. No flop, cada um customizou uma garrafa com pedrarias e fez uma foto: Matthel e Bárbara se salvaram, e quem sai entre Aysha e Talitah só é revelado no episódio 6."
+    "5": "Breia foi a eliminada do flop do episódio 4, revelada na abertura. Antes da prova, cada um escreveu um \"correio deselegante\" para um colega, e Matthel foi quem mais recebeu cartas. A prova principal foi em duplas, escolhidas por Talitah como vencedora da semana anterior: uma live de Black Friday do TikTok Shop, com 5 minutos para vender cinco produtos. Aysha e Matthel fizeram a melhor apresentação, mas esqueceram de dizer as datas da promoção e foram direto para o flop por erro de briefing. Latyffa e Jheny venceram e mandaram Talitah e Bárbara para o flop. No flop, cada um customizou uma garrafa com pedrarias e fez uma foto: Matthel e Bárbara se salvaram, e quem sai entre Aysha e Talitah só é revelado no episódio 6.",
+    "6": "O episódio abriu com o resultado do flop do episódio 5: Talitah se salvou, e Aysha, que perdeu, ganhou uma segunda chance das juradas, que disseram que ela tinha carregado a melhor live da semana. No QG, Aysha e Talitah discutiram de novo, e Aysha mandou Talitah ficar calada enquanto respondia a Eduardo, que avisou que duas pessoas sairiam. A prova, da 99Food, foi uma foto de editorial com maquiagem e peruca feita com as sacolas de papel kraft, cada um inspirado num prato. Latyffa e Jheny, vencedoras da semana anterior, mandaram Talitah direto para o flop; depois, Jheny trocou os pratos de Gabriel e Sttefone, e Latyffa pausou Matthel e Sttefone por 30 minutos. Sttefone venceu, com Gabriel e Aysha no top 3. Foram para o flop Talitah, Matthel, Latyffa, por erro de briefing, e Jheny, escolhida por Sttefone. No react das casas das juradas, Talitah e Latyffa se salvaram, e Jheny e Matthel foram eliminados no próprio episódio."
   },
   "comentarios_resumo": {
     "1": [
@@ -7293,6 +8736,56 @@ window.DADOS = {
         "texto": "A Jheny falou em um dos lounges que a Talitah muda rápido de opinião, mas a Jheny sustenta nada, nossa ela muda O TEMPO INTEIRO",
         "curtidas": 1326,
         "sentimento": "negativo"
+      }
+    ],
+    "6": [
+      {
+        "nome": "Aysha Pink",
+        "tema": "Segunda chance injusta",
+        "mencoes": 1098,
+        "texto": "Não acredito que esperei tudo isso pra no final a aysha continuar no programa!!",
+        "curtidas": 25014,
+        "sentimento": "negativo"
+      },
+      {
+        "nome": "Aysha Pink",
+        "tema": "Omissão de Edu e Fih",
+        "mencoes": 445,
+        "texto": "Cara a Aysha gritando com a Talitah e ninguém fez nada nem os meninos mds, só pelo ENTRETENIMENTO?",
+        "curtidas": 9682,
+        "sentimento": "negativo"
+      },
+      {
+        "nome": "Talitah Sampaio",
+        "tema": "Resiliência e força de Talitah",
+        "mencoes": 381,
+        "texto": "Dá pra ver que a Talita segura o choro toda hora, que desconfortavel",
+        "curtidas": 12655,
+        "sentimento": "positivo"
+      },
+      {
+        "nome": "Bárbara Freitas",
+        "tema": "Ataque à Talitah no episódio",
+        "mencoes": 71,
+        "texto": "A barbara até gostava dela mais tá indo na conversa dos outros atacando a talittah , tá bem constrangedor ver esse bullying contra talittah",
+        "curtidas": 380,
+        "sentimento": "negativo"
+      },
+      {
+        "nome": "Sttefone",
+        "tema": "Vitória injusta na prova",
+        "mencoes": 82,
+        "texto": "Eu ainda não entendi, os meninos prometeram que seria o melhor episódio... Tô esperando esse melhor pq Aysha não foi eliminada, prova com tema besta parecendo prova de Flop, Thalitah sendo obviamente colocada pro Flop…",
+        "curtidas": 535,
+        "sentimento": "negativo"
+      },
+      {
+        "nome": "Jheny Albano",
+        "tema": "Desempenho na prova do flop",
+        "mencoes": 84,
+        "texto": "O vídeo da latifa estava péssimo comparado ao da Jheny. As vezes da a sensação que os meninos salvam algumas pessoas do flop pela trajetória do programa e não pela prova do flop em si.",
+        "curtidas": 55,
+        "sentimento": "positivo"
       }
     ]
   },

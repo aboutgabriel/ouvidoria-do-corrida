@@ -1,5 +1,7 @@
-episodio,houve_eliminacao,motivo
-1,sim,
-2,nao,"Paizinho desistiu durante a prova do flop, então já se sabia quem ia sair"
-3,sim,
-4,sim,
+episodio,houve_eliminacao,motivo,perdeu_flop,teste
+1,sim,,,
+2,nao,"Paizinho desistiu durante a prova do flop, então já se sabia quem ia sair",,
+3,sim,,,
+4,sim,,,
+5,nao,"Aysha perdeu o flop, mas ganhou uma segunda chance e voltou no episódio 6",Aysha Pink,
+6,sim,"O resultado do flop foi revelado no próprio episódio, então os comentários já sabiam quem saiu",,nao
